@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 800,
+    "stock": 5,
+    "image": "https://via.placeholder.com/100",
+    "description": "Powerful laptop for work"
+  },
+  {
+    "id": 2,
+    "name": "Phone",
+    "category": "Electronics",
+    "price": 500,
+    "stock": 8,
+    "image": "https://via.placeholder.com/100",
+    "description": "Smartphone with good camera"
+  },
+  {
+    "id": 3,
+    "name": "Shoes",
+    "category": "Fashion",
+    "price": 70,
+    "stock": 12,
+    "image": "https://via.placeholder.com/100",
+    "description": "Comfortable running shoes"
+  },
+  {
+    "id": 4,
+    "name": "Watch",
+    "category": "Accessories",
+    "price": 120,
+    "stock": 6,
+    "image": "https://via.placeholder.com/100",
+    "description": "Stylish wrist watch"
+  },
+  {
+    "id": 5,
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 90,
+    "stock": 10,
+    "image": "https://via.placeholder.com/100",
+    "description": "Wireless headphones"
+  },
+  {
+    "id": 6,
+    "name": "Backpack",
+    "category": "Bags",
+    "price": 45,
+    "stock": 7,
+    "image": "https://via.placeholder.com/100",
+    "description": "Durable travel backpack"
+  },
+  {
+    "id": 7,
+    "name": "Keyboard",
+    "category": "Electronics",
+    "price": 60,
+    "stock": 9,
+    "image": "https://via.placeholder.com/100",
+    "description": "Mechanical keyboard"
+  },
+  {
+    "id": 8,
+    "name": "Mouse",
+    "category": "Electronics",
+    "price": 35,
+    "stock": 15,
+    "image": "https://via.placeholder.com/100",
+    "description": "Gaming mouse"
+  }
+]
